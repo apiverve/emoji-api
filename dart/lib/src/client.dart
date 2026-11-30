@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/emoji?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [emoji] (required) - The emoji for which you want to get the text representation (e.g., 🥳)
+/// * [emoji] (required) - The emoji for which you want to get the text representation (e.g., 🥳). A :shortcode: such as :smile: or a code point such as U+1F600 is also accepted
 class EmojiClient {
   final String apiKey;
   final String baseUrl;
