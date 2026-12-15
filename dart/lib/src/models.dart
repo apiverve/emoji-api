@@ -58,15 +58,24 @@ class PremiumInfo {
 class EmojiData {
   num? count;
   List<EmojiDataEmojisfoundItem>? emojisFound;
+  num? total;
+  num? page;
+  num? pages;
 
   EmojiData({
     this.count,
     this.emojisFound,
+    this.total,
+    this.page,
+    this.pages,
   });
 
   factory EmojiData.fromJson(Map<String, dynamic> json) => EmojiData(
       count: json['count'],
       emojisFound: (json['emojisFound'] as List?)?.map((e) => EmojiDataEmojisfoundItem.fromJson(e)).toList(),
+      total: json['total'],
+      page: json['page'],
+      pages: json['pages'],
     );
 }
 

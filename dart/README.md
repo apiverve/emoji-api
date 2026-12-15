@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_emoji: ^1.2.7
+  apiverve_emoji: ^1.2.8
 ```
 
 Then run:
@@ -69,7 +69,10 @@ void main() async {
         "ios_version": "12.1",
         "codePoint": "1f973"
       }
-    ]
+    ],
+    "total": 1,
+    "page": 1,
+    "pages": 1
   }
 }
 ```
