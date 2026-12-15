@@ -37,6 +37,15 @@ namespace APIVerve.API.EmojiLookup
 
         [JsonProperty("emojisFound")]
         public EmojisFound[] EmojisFound { get; set; }
+
+        [JsonProperty("total")]
+        public long? Total { get; set; }
+
+        [JsonProperty("page")]
+        public long? Page { get; set; }
+
+        [JsonProperty("pages")]
+        public long? Pages { get; set; }
     }
 
     public partial class EmojisFound

@@ -383,7 +383,10 @@ using (var apiClient = new EmojiLookupAPIClient("[YOUR_API_KEY]"))
         "ios_version": "12.1",
         "codePoint": "1f973"
       }
-    ]
+    ],
+    "total": 1,
+    "page": 1,
+    "pages": 1
   }
 }
 ```
