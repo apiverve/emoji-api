@@ -68,6 +68,9 @@ paths:
                       unicode_version: '11.0'
                       ios_version: '12.1'
                       codePoint: 1f973
+                  total: 1
+                  page: 1
+                  pages: 1
         '401':
           description: Your request was not authorized, or your API Key was invalid
         '404':
