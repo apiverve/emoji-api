@@ -27,6 +27,9 @@ declare module '@apiverve/emoji' {
   interface EmojiLookupData {
       count:       number | null;
       emojisFound: EmojisFound[];
+      total:       number | null;
+      page:        number | null;
+      pages:       number | null;
   }
   
   interface EmojisFound {
